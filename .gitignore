@@ -1,0 +1,14 @@
+# Veri dosyasi repoya eklenmez; notebook ilk calistirmada UCI'den indirir
+online_shoppers_intention.csv
+*.zip
+
+# Notebook'un urettigi ciktilar
+figures/
+outputs/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
