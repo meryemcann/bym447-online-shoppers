@@ -10,7 +10,7 @@
 
 Bir e-ticaret oturumunun satın almayla bitip bitmeyeceğini (`Revenue`) oturumdaki gezinme davranışından tahmin eden ikili sınıflandırma çalışması. Veri hazırlıktan değerlendirmeye kadar tüm süreç tek bir notebook'ta yer alır:
 
-- keşifsel veri analizi,
+- ham verinin en başta eğitim/test olarak ayrılması; keşifsel veri analizi ve tüm kararların yalnızca eğitim kümesine dayanması,
 - sızıntıyı önleyen `Pipeline` tabanlı ön işleme (özellik mühendisliği, aykırı değer kırpma + log, ölçekleme, nadir kategori birleştirme, one-hot kodlama, sınıf ağırlıklandırma),
 - referans modeller ve altı yöntemin (Lojistik Regresyon, k-NN, Karar Ağacı, Rastgele Orman, Gradyan Artırma, SVM) 5 katlı CV ile karşılaştırılması,
 - test kümesinde tek seferlik değerlendirme,
@@ -39,8 +39,8 @@ Notebook'u baştan sona sırayla çalıştırın (Run All). Rastgelelik `random_
 
 | Model | F1 | Precision | Recall | PR-AUC | ROC-AUC |
 |---|---|---|---|---|---|
-| Rastgele Orman (eşik 0,53) | 0,680 | 0,629 | 0,741 | 0,725 | 0,931 |
-| Kural: `PageValues > 0` | 0,670 | 0,571 | 0,812 | – | – |
+| Rastgele Orman (eşik 0,57) | 0,667 | 0,630 | 0,709 | 0,733 | 0,926 |
+| Kural: `PageValues > 0` | 0,649 | 0,555 | 0,780 | – | – |
 
 Ayrıntılı yorumlar, ablasyon ve hata analizi sonuçları proje raporundadır.
 
